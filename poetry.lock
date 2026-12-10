@@ -1569,18 +1569,18 @@ files = [
 
 [[package]]
 name = "mypy-boto3-lambda"
-version = "1.35.21"
-description = "Type annotations for boto3.Lambda 1.35.21 service generated with mypy-boto3-builder 8.1.0"
+version = "1.44.22"
+description = "Type annotations for boto3 Lambda 1.44.22 service generated with mypy-boto3-builder 8.12.0"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.9"
 groups = ["dev"]
 files = [
-    {file = "mypy_boto3_lambda-1.35.21-py3-none-any.whl", hash = "sha256:cab94878f2776b80e009b0f11f734961565162f182274553f5faf24f1f68dbc1"},
-    {file = "mypy_boto3_lambda-1.35.21.tar.gz", hash = "sha256:da25ea004e8f69761008a7224a77d7c25618dc1a3e35d3e2eb68a2df09952d59"},
+    {file = "mypy_boto3_lambda-1.44.22-py3-none-any.whl", hash = "sha256:4373ccfc649065ab3af490b3157eb2f97d52daa8383c4c224b9721dd35faedef"},
+    {file = "mypy_boto3_lambda-1.44.22.tar.gz", hash = "sha256:ac7600179df0504c116c4ad5c919be5a1b27c98f8094e1ca8178b63326d04794"},
 ]
 
 [package.dependencies]
-typing-extensions = {version = ">=4.1.0", markers = "python_version < \"3.12\""}
+typing-extensions = {version = "*", markers = "python_version < \"3.12\""}
 
 [[package]]
 name = "mypy-boto3-s3"
